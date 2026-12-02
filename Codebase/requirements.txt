@@ -1,5 +1,5 @@
 # Core D2E2S Requirements
-Jinja2==3.1.2
+Jinja2==3.1.6
 numpy==1.24.3
 tensorboardX==2.6
 tqdm==4.65.0
